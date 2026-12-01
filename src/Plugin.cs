@@ -15,7 +15,7 @@ namespace PortalFreight
     {
         public const string GUID = "felih.PortalFreight";
         public const string NAME = "Portal Freight";
-        public const string VERSION = "1.0.0";
+        public const string VERSION = "1.0.1";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<bool> Enabled;
